@@ -1,10 +1,10 @@
 # Gibson Kabugi
 
-**I Ship Production Systems from Nairobi.**
+**Technology that keeps work moving, built in Nairobi.**
 
-Enterprise ERP across 20 countries by day. AI-enabled products and growth infrastructure the rest of the time.
+I build systems that take work off your team's plate: reliable enterprise platforms, AI tools with clear controls, and digital services that help people take the next step.
 
-Most AI engineering happens on fast connections with cheap compute and mature payment rails. Mine does not. That constraint makes the work better.
+My work spans enterprise ERP across 20 countries and products built through SeePU Solutions, including ContentOS for content operations and KaziFit for vacancy checks and evidence-led applications. Built in Nairobi, with mobile users, constrained connections and day-to-day operations in mind.
 
 [gibson.seepu.co.ke](https://gibson.seepu.co.ke) · [LinkedIn](https://www.linkedin.com/in/gibson-kabugi-9b043250/) · [seepu.co.ke](https://seepu.co.ke) · [Digital card](https://gibson.seepu.co.ke/card/) · [Photography](https://kahuna.photos/)
 
@@ -27,6 +27,30 @@ Technical SEO including Core Web Vitals, crawlability, and site migrations. GEO 
 ---
 
 ## Selected work
+
+### [SeePU ContentOS](https://seepu.co.ke/#contentos) · *Live*
+
+**Consistent content. Your approval. Results you can inspect.**
+
+Keep your brand visible without making content your second job. SeePU ContentOS turns market research and your brand voice into a structured calendar, posts adapted for each connected channel, and a private workspace where your team reviews every post before publication. SeePU runs the content operation; you keep control of what carries your name and ownership of the output.
+
+The approval is tied to the exact wording, media and publishing time. Change any of them and the post needs a fresh decision. Channel boundaries keep each client's content on their own accounts, while publishing checks and a proof page show what went live, what needs attention and how each channel performed.
+
+Built with Next.js, TypeScript, Cloudflare Workers, D1, R2, Better Auth and the Postiz API.
+
+[See how ContentOS works](https://seepu.co.ke/#contentos) · [Discuss your content needs](https://seepu.co.ke/#contact)
+
+### [KaziFit](https://kazifit.seepu.co.ke/check) · *Public vacancy check; application tools in restricted testing*
+
+**Check the opportunity. Match your evidence. Make your experience count.**
+
+An opportunity worth pursuing deserves an application built on evidence. KaziFit helps Kenyan and African job seekers check a job advert before replying or paying, then connect their confirmed experience to the requirements of UN, African Union, Africa CDC, INGO and donor roles. The free public check shows sources, observations and practical next steps, including what could not be checked.
+
+The application workflow is built for restricted testing: a confirmed master profile, requirement matching, gap analysis, tailored CVs and cover letters, agency form answers, and application tracking. Writing is grounded in profile evidence, and the applicant reviews and submits it. General access to career-data features awaits the privacy and production launch requirements. Pricing and M-Pesa activation are still pending.
+
+Built with vinext's Next.js App Router API, TypeScript, Cloudflare Workers, D1, R2, Better Auth and the Anthropic API.
+
+[Try the free vacancy check](https://kazifit.seepu.co.ke/check) · [Ask about a walkthrough](https://seepu.co.ke/#contact)
 
 ### [Muthoni's Bake House](https://www.muthonibakehouse.co.ke/)
 ![Next.js 16](https://img.shields.io/badge/Next.js%2016-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React 19](https://img.shields.io/badge/React%2019-61DAFB?style=flat-square&logo=react&logoColor=000000) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Sanity 6](https://img.shields.io/badge/Sanity%206-F03E2F?style=flat-square&logo=sanity&logoColor=white) ![Anthropic SDK](https://img.shields.io/badge/Anthropic%20SDK-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
@@ -60,20 +84,6 @@ One partner. Complete ICT and digital growth. Static marketing site engineered f
 The card behind the QR on my business cards: tap-to-save contact, one-tap call, WhatsApp, email, LinkedIn and GitHub, and a private dashboard with all-time scans, button taps, country, city and device. A Cloudflare Worker feeds a SQLite-backed Durable Object for atomic counters, with a KV event log for the activity feed.
 
 > The interesting constraint: GitHub Pages cannot set response headers, and a public tracking endpoint is an open invitation to abuse. So the dashboard uses a signed HttpOnly session cookie instead of a stored password, throttling lives in the Durable Object where it cannot be raced, every page runs a hash-based CSP with no unsafe-inline, and no IP address is ever stored.
-
-### SeePU ContentOS · *Live*
-![Next.js 16](https://img.shields.io/badge/Next.js%2016-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Better Auth](https://img.shields.io/badge/Better%20Auth-4B5563?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![Claude Code skills](https://img.shields.io/badge/Claude%20Code%20skills-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Postiz API](https://img.shields.io/badge/Postiz%20API-4B5563?style=flat-square) ![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-0078D4?style=flat-square&logo=microsoftoffice&logoColor=white) ![GA4](https://img.shields.io/badge/GA4-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
-
-Productised AI content generation and multi-platform publishing, live since 1 Nov 2026 with a pilot client on five channels. SeePU owns the engine and each client owns their output, so a new client onboards by copying a template folder and the engine is not edited. It holds a voice framework, a prompt library, verified platform constraints, SOPs, a validator and a Postiz scheduling client. An invite-only portal on Cloudflare Workers, D1 and R2 gives each client a private workspace where their approvers decide post by post.
-
-> The interesting constraint: generated content must never go out under a client's name without a named approver's sign-off. The scheduler refuses a batch whose approver is not named in that client's config and recorded in the approval log, a post or image changed after approval, and any channel outside that client's own list, so one client's post cannot land on another's account. A rule file keeps client detail out of the engine, so the product claim holds or fails loudly.
-
-### KaziFit · *In development*
-![Next.js 16](https://img.shields.io/badge/Next.js%2016-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Anthropic API](https://img.shields.io/badge/Anthropic%20API-D97757?style=flat-square&logo=anthropic&logoColor=white) ![M-Pesa](https://img.shields.io/badge/M--Pesa-4B5563?style=flat-square)
-
-Application platform for African professionals applying for UN, African Union, Africa CDC, INGO and donor roles, priced in KES and paid by M-Pesa. A free, no-signup vacancy check reports what was and was not found about a posting, and the paid layer maps a user's confirmed profile to each requirement before tailoring the CV and cover letter. The production build is now in development, on the stack shown.
-
-> The interesting constraint: Kenyan job seekers are targeted by recruitment fraud, so the vacancy check never calls a posting or employer safe, legitimate or a scam. It reports the sources checked and what it found and did not find, with no trust score out of 100, and generation draws only on the user's confirmed profile so it cannot invent a credential.
 
 ### Live sites I built and maintain
 
@@ -121,6 +131,6 @@ My documentary photography has been published by the [United Nations](https://ne
 
 Nairobi · UTC+3
 
-Open to conversations about AI engineering, digital transformation, and enterprise systems roles, particularly where emerging market context is an asset rather than a footnote.
+Need a clearer content operation, an AI workflow your team can control, or enterprise systems that support the way you work? Tell me where the work gets stuck. I am open to client projects, product collaborations and roles in AI engineering, digital transformation and enterprise systems.
 
 [LinkedIn](https://www.linkedin.com/in/gibson-kabugi-9b043250/) · [seepu.co.ke](https://seepu.co.ke) · [Digital card](https://gibson.seepu.co.ke/card/) · [Photography](https://kahuna.photos/)
