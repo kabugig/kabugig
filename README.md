@@ -28,17 +28,17 @@ Technical SEO including Core Web Vitals, crawlability, and site migrations. GEO 
 
 ## Selected work
 
-### [SeePU ContentOS](https://seepu.co.ke/#contentos) · *Live*
+### [SeePU ContentOS](https://seepu.co.ke/contentos) · *Live*
 
 **Consistent content. Your approval. Results you can inspect.**
 
-Keep your brand visible without making content your second job. SeePU ContentOS turns market research and your brand voice into a structured calendar, posts adapted for each connected channel, and a private workspace where your team reviews every post before publication. SeePU runs the content operation; you keep control of what carries your name and ownership of the output.
+Keep your brand visible without making content your second job. SeePU ContentOS turns market research and your brand voice into a structured calendar, posts adapted for each connected channel, and a private workspace where your team reviews every post before publication. SeePU runs the content operation; you keep control of what carries your name and ownership of the output. SeePU runs its own nine channels on it.
 
 The approval is tied to the exact wording, media and publishing time. Change any of them and the post needs a fresh decision. Channel boundaries keep each client's content on their own accounts, while publishing checks and a proof page show what went live, what needs attention and how each channel performed.
 
 Built with Next.js, TypeScript, Cloudflare Workers, D1, R2, Better Auth and the Postiz API.
 
-[See how ContentOS works](https://seepu.co.ke/#contentos) · [Discuss your content needs](https://seepu.co.ke/#contact)
+[Watch ContentOS in one minute](https://seepu.co.ke/contentos#film) · [See how ContentOS works](https://seepu.co.ke/#contentos) · [Discuss your content needs](https://seepu.co.ke/#contact)
 
 ### [KaziFit](https://kazifit.seepu.co.ke/check) · *Public vacancy check; application tools in restricted testing*
 
