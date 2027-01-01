@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-aEhOINm6y8tZLstyfU07qPWaMwVyOYMgfCgKAzom0pI=' 'sha256-NNfFBVm5pezsoWrn7zsDV8+cLxRG8kc4KvBhEe3/Q+g=' 'sha256-fjskmgv4Llh0oKrUNT98V4atut2uA2bjyjRettK0O1E='; style-src 'self' 'sha256-yo2tx6M7309V9n8naD+/2wh5cFFOU6KxMi954X5Hj5c='; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-aEhOINm6y8tZLstyfU07qPWaMwVyOYMgfCgKAzom0pI=' 'sha256-b3LXhYnyZ7ofdtgDNWUuhvA9UliBLG9/bw8vQuf3/zg=' 'sha256-fjskmgv4Llh0oKrUNT98V4atut2uA2bjyjRettK0O1E='; style-src 'self' 'sha256-yo2tx6M7309V9n8naD+/2wh5cFFOU6KxMi954X5Hj5c='; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'">
 <title>Gibson Kabugi | AI Engineering &amp; Enterprise Systems, Nairobi Kenya</title>
 
 <link rel="canonical" href="https://gibson.seepu.co.ke/">
@@ -640,7 +640,7 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--accent-ink);outline-o
   </div>
 </section>
 
-<footer><div class="wrap">© 2011 to 2026 Gibson Kabugi &middot; Built and maintained in Nairobi</div></footer>
+<footer><div class="wrap">© 2011 to <span id="yr">2027</span> Gibson Kabugi &middot; Built and maintained in Nairobi</div></footer>
 
 <script>
 (function(){
@@ -665,6 +665,10 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--accent-ink);outline-o
     try{localStorage.setItem('gk-theme',next)}catch(e){}
     sync();
   })}
+
+  /* keep the footer year current */
+  var yr=document.getElementById('yr');
+  if(yr){yr.textContent=new Date().getFullYear()}
 
   /* follow the OS only until the visitor picks a side */
   if(window.matchMedia){
